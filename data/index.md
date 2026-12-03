@@ -105,8 +105,9 @@ There are also lecture recordings from 2025 available in the table below. Please
       <td><a href="https://docs.google.com/presentation/d/1dp1UPG-Sr0GLlQZMjwKxqumu6h4AAUPmYlR3EAF5Ua4/edit?usp=sharing">Slides 12</a></td>
     </tr>
     <tr>
-      <td>Part 13 (2025)</td>
-      <td><a href="https://youtu.be/3S_kPT5jcRw">Recording 04.12.2025</a></td>
+      <td>Part 13 (2026)</td>
+      <td><a href="https://youtu.be/5SS8SWGqWk8">Recording 03.12.2026</a></td>
+      <td><a href="https://docs.google.com/presentation/d/1sejEK07O3zPkFkTQXZ52_Vuk0_XwL5RxSWYg4CIIyYQ/edit?usp=sharing">Slides 13</a></td>
     </tr>
     <tr>
       <td>Part 14</td>
