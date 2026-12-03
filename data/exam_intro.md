@@ -19,7 +19,7 @@ hide_in_sidebar: false
 #### Exam arrangements
 
 - Your solutions to the programming tasks in the exam will be submitted in the Visual Studio Code programming environment, in the same manner as the weekly exercises on the course.
-- The course exam can be taken on October 27th 2026 **between 10:00 (UTC+2) AM and 10:00 PM (UTC+2)**.
+- The course exam can be taken on December 5th 2026 **between 10:00 (UTC+2) AM and 10:00 PM (UTC+2)**.
 - The exam ends at 10:00 PM (UTC+2) at the latest. If you want to be able to spend the maximum time allowed on the exam, you should **start at 6:00 PM (UTC+2) at the latest**.
 - You will have **four hours** to complete the exam. If you have been granted extra time through special arrangements, you will have five hours to complete the exam, and should start at 5:00 PM (UTC+2) at the latest.
 

@@ -12,25 +12,25 @@ To pass the Python Programming MOOC courses, you are expected to both complete e
 
 #### Introduction to Programming
 
-* ~~Saturday 07.03.2026~~
-* ~~Saturday 02.05.2026~~
-* ~~Saturday 06.06.2026~~
-* ~~Saturday 18.07.2026~~
-* ~~Saturday 05.09.2026~~
-* Tuesday 27.10.2026
-* Saturday 5.12.2026
-* Saturday 16.1.2027
+- ~~Saturday 07.03.2026~~
+- ~~Saturday 02.05.2026~~
+- ~~Saturday 06.06.2026~~
+- ~~Saturday 18.07.2026~~
+- ~~Saturday 05.09.2026~~
+- ~~Tuesday 27.10.2026~~
+- Saturday 5.12.2026
+- Saturday 16.1.2027
 
 #### Advanced Course in Programming
 
-* ~~Saturday 14.03.2026~~
-* ~~Saturday 09.05.2026~~
-* ~~Saturday 13.06.2026~~
-* ~~Saturday 15.08.2026~~
-* ~~Tuesday 20.10.2026~~
-* Tuesday 15.12.2026
-* Saturday 23.01.2027
-* Saturday 27.02.2027
+- ~~Saturday 14.03.2026~~
+- ~~Saturday 09.05.2026~~
+- ~~Saturday 13.06.2026~~
+- ~~Saturday 15.08.2026~~
+- ~~Tuesday 20.10.2026~~
+- Tuesday 15.12.2026
+- Saturday 23.01.2027
+- Saturday 27.02.2027
 
 ## Taking a programming exam
 
@@ -44,11 +44,11 @@ You may take part in any number of the exams listed above. The highest grade ach
 
 <notice>All times are local time in Helsinki, Finland</notice>
 
-* You do not need to enroll for the exam.
-* The course exam can be taken on exam date **between 10:00 AM and 10:00 PM**.
-* The exam ends at 10:00 PM at the latest. If you want to be able to spend the maximum time allowed on the exam, you should **start at 6:00 PM at the latest**.
-* You will have **four hours** to complete the exam. If you have been granted extra time through special arrangements, you will have five hours to complete the exam, and should start at 5:00 PM at the latest.
-* Your solutions to the programming tasks in the exam are submitted in the same manner as your solutions to the programming exercises on the course.
+- You do not need to enroll for the exam.
+- The course exam can be taken on exam date **between 10:00 AM and 10:00 PM**.
+- The exam ends at 10:00 PM at the latest. If you want to be able to spend the maximum time allowed on the exam, you should **start at 6:00 PM at the latest**.
+- You will have **four hours** to complete the exam. If you have been granted extra time through special arrangements, you will have five hours to complete the exam, and should start at 5:00 PM at the latest.
+- Your solutions to the programming tasks in the exam are submitted in the same manner as your solutions to the programming exercises on the course.
 
 More detailed instructions will be published on these pages before the exam date.
 
@@ -107,7 +107,6 @@ To pass the course, you must have received at least 25% of the exercise points f
 #### Exam points cutoff
 
 To pass the course, you must receive at least 50% of the total points available in the exam.
-
 
 #### Suspected cheating
 
