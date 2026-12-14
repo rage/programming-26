@@ -18,7 +18,7 @@ To pass the Python Programming MOOC courses, you are expected to both complete e
 - ~~Saturday 18.07.2026~~
 - ~~Saturday 05.09.2026~~
 - ~~Tuesday 27.10.2026~~
-- Saturday 5.12.2026
+- ~~Saturday 5.12.2026~~
 - Saturday 16.1.2027
 
 #### Advanced Course in Programming
